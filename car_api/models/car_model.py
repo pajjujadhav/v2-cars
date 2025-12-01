@@ -3,20 +3,23 @@ from datetime import date
 from typing import Optional
 
 class CarBase(BaseModel):
-    Car_name:str
+    car_name:str
     price:str
     owner_name:str 
-    mamifactured_date:date
+    manufactured_date:date
 
 class CarCreate(CarBase):
-    pass 
+    pass
 
 class CarUpdate(BaseModel):
-    Car_name:str
+    car_name:str
     price:str
     owner_name:str 
-    mamifactured_date:date
+    manufactured_date:date
 
 class CarOut(BaseModel):
     s_no:int
     car_name:str
+    price:str
+    owner_name:str 
+    manufactured_date:date
